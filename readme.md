@@ -18,7 +18,7 @@ Modern AI systems—including LLMs like ChatGPT and Gemini—depend on attention
 ## Contents & Directory Structure
 
 ```
-src-abnn/
+Fault-Taxonomy-for-Attention-Based-Neural-Networks/
   Code/
     requirements.txt           # Python dependencies
     config.json                # Configuration settings for scripts
@@ -55,26 +55,26 @@ ICSE_2026_ABNN.pdf            # Submitted research paper
 
 2. **Replication & Artifact Evaluation**
 
-   * **Code and Data:** Navigate to `src-abnn/Code/` for all scripts and supporting files.
+   * **Code and Data:** Navigate to `./Code/` for all scripts and supporting files.
 
-     * Follow setup and run instructions in `src-abnn/Code/readme.md`.
-   * **Qualitative Reliability:** All manual annotation and inter-rater agreement analyses supporting the taxonomy are documented in `src-abnn/Qualitative/`.
+     * Follow setup and run instructions in `./Code/readme.md`.
+   * **Qualitative Reliability:** All manual annotation and inter-rater agreement analyses supporting the taxonomy are documented in `./Qualitative/`.
 
-     * See `src-abnn/Qualitative/readme.md` for structure and how to interpret agreement files.
+     * See `./Qualitative/readme.md` for structure and how to interpret agreement files.
 
 3. **Environment Setup**
 
    * Python 3.9+ is recommended. Install dependencies via:
 
      ```
-     pip install -r src-abnn/Code/requirements.txt
+     pip install -r ./Code/requirements.txt
      ```
    * Adjust `config.json` as needed to reproduce or extend analyses.
 
 4. **Reproducing Results**
 
    * Main pipeline: run `main_pipeline.py` to orchestrate end-to-end reproduction.
-   * For custom analysis (RQ2, RQ4, taxonomy development), see dedicated scripts and explanations in `src-abnn/Code/readme.md`.
+   * For custom analysis (RQ2, RQ4, taxonomy development), see dedicated scripts and explanations in `./Code/readme.md`.
 
 5. **Artifact Evaluation**
 
@@ -85,15 +85,15 @@ ICSE_2026_ABNN.pdf            # Submitted research paper
 
 ## Detailed Subfolder Descriptions
 
-### src-abnn/Code/
+### ./Code/
 
 * **Purpose:** Scripts for data collection, manual and statistical analysis, taxonomy development, and visualization.
-* **Instructions:** Step-by-step usage instructions for running each script and reproducing study results can be found in `src-abnn/Code/readme.md`.
+* **Instructions:** Step-by-step usage instructions for running each script and reproducing study results can be found in `./Code/readme.md`.
 
-### src-abnn/Qualitative/
+### ./Qualitative/
 
 * **Purpose:** Reliability and validity assessment of manual annotation and taxonomy development. Includes agreement statistics, consensus-building records, and metrics for qualitative validity.
-* **Instructions:** See `src-abnn/Qualitative/readme.md` for explanations of each file and guidance on how to use these artifacts in your own studies.
+* **Instructions:** See `./Qualitative/readme.md` for explanations of each file and guidance on how to use these artifacts in your own studies.
 
 ---
 
@@ -120,4 +120,4 @@ ICSE_2026_ABNN.pdf            # Submitted research paper
 
 ---
 
-**For any issues, questions, or requests, please consult the individual README files inside each subfolder, or contact the authors as listed in the paper.**
+**For any issues, questions, or requests, please consult the individual README files inside each subfolder or contact the authors as listed in the paper.**
