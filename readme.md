@@ -85,12 +85,12 @@ ICSE_2026_ABNN.pdf            # Submitted research paper
 
 ## Detailed Subfolder Descriptions
 
-### ./Code/
+###  Code
 
 * **Purpose:** Scripts for data collection, manual and statistical analysis, taxonomy development, and visualization.
 * **Instructions:** Step-by-step usage instructions for running each script and reproducing study results can be found in `./Code/readme.md`.
 
-### ./Qualitative/
+### Qualitative
 
 * **Purpose:** Reliability and validity assessment of manual annotation and taxonomy development. Includes agreement statistics, consensus-building records, and metrics for qualitative validity.
 * **Instructions:** See `./Qualitative/readme.md` for explanations of each file and guidance on how to use these artifacts in your own studies.
