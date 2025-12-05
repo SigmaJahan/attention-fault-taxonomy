@@ -1,6 +1,6 @@
 # Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks
 
-\[**Submitted to ICSE 2026**]
+\[**Accepted in ICSE 2026**]
 
 This repository contains the complete artifact and replication package for the ICSE 2026 submission:
 **"Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks"**
