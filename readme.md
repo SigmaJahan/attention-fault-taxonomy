@@ -1,8 +1,8 @@
 # Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks
 
-\[**Accepted in ICSE 2026**]
+\[**Published at ICSE 2026**] DOI: [10.1145/3744916.3773118](https://doi.org/10.1145/3744916.3773118)
 
-This repository contains the complete artifact and replication package for the ICSE 2026 submission:
+This repository contains the complete artifact and replication package for the ICSE 2026 paper:
 **"Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks"**
 
 ---
@@ -102,11 +102,14 @@ ICSE_2026_ABNN.pdf            # Submitted research paper
 * **Paper Reference:**
 
   ```
-  @article{anonymous2026attention,
+  @inproceedings{jahan2026attention,
     title={Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks},
-    author={Anonymous Author(s)},
-    journal={ICSE 2026 (submitted)},
-    year={2026}
+    author={Jahan, Sigma and Rajput, S. and Sharma, T. and Rahman, M. M.},
+    booktitle={Proceedings of the IEEE/ACM International Conference on Software Engineering (ICSE)},
+    address={Rio de Janeiro, Brazil},
+    pages={3053--3065},
+    year={2026},
+    doi={10.1145/3744916.3773118}
   }
   ```
 * **Correspondence:** Please use the anonymized contact provided in the paper or GitHub repository.
