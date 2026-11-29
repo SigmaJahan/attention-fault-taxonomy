@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Jahan"
     given-names: "Sigma"
-repository-code: "https://github.com/SigmaJahan/Taxonomy-of-Faults-ABNN"
+repository-code: "https://github.com/SigmaJahan/attention-fault-taxonomy"
 license: MIT
 preferred-citation:
   type: conference-paper
