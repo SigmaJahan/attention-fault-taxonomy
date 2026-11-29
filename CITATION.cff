@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks (replication package)"
+type: software
+authors:
+  - family-names: "Jahan"
+    given-names: "Sigma"
+repository-code: "https://github.com/SigmaJahan/Taxonomy-of-Faults-ABNN"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks"
+  authors:
+    - family-names: "Jahan"
+      given-names: "Sigma"
+    - family-names: "Rajput"
+      given-names: "Saurabhsingh"
+    - family-names: "Sharma"
+      given-names: "Tushar"
+    - family-names: "Rahman"
+      given-names: "Masud"
+  collection-title: "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering (ICSE)"
+  start: 3053
+  end: 3065
+  year: 2026
+  doi: "10.1145/3744916.3773118"

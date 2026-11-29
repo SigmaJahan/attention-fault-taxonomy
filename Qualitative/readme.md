@@ -152,4 +152,4 @@ agreement_analysis/
 
 ## Citation
 When using these materials, please cite the original study:
-> Anonymous Authors. "Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks." In Proceedings of the 47th International Conference on Software Engineering (ICSE), 2026.
+> Sigma Jahan, Saurabhsingh Rajput, Tushar Sharma, and Masud Rahman. "Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks." In Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering (ICSE), pp. 3053-3065, 2026. https://doi.org/10.1145/3744916.3773118
