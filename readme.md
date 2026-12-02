@@ -104,7 +104,7 @@ ICSE_2026_ABNN.pdf            # Submitted research paper
   ```
   @inproceedings{jahan2026attention,
     title={Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks},
-    author={Jahan, Sigma and Rajput, S. and Sharma, T. and Rahman, M. M.},
+    author={Jahan, Sigma and Rajput, Saurabhsingh and Sharma, Tushar and Rahman, Masud},
     booktitle={Proceedings of the IEEE/ACM International Conference on Software Engineering (ICSE)},
     address={Rio de Janeiro, Brazil},
     pages={3053--3065},
@@ -112,13 +112,13 @@ ICSE_2026_ABNN.pdf            # Submitted research paper
     doi={10.1145/3744916.3773118}
   }
   ```
-* **Correspondence:** Please use the anonymized contact provided in the paper or GitHub repository.
+* **Correspondence:** Open an issue on this repository.
 
 ---
 
 ## License & Acknowledgments
 
-* This replication package and dataset are provided for research and artifact evaluation purposes. Check the `ICSE_2026_ABNN.pdf` for up-to-date publication and citation information.
+* This replication package and dataset are released under the MIT License (see `LICENSE`). Check the `ICSE_2026_ABNN.pdf` for up-to-date publication and citation information.
 * For more information or updates, visit the [ICSE 2026 conference site](https://conf.researchr.org/home/icse-2026).
 
 ---

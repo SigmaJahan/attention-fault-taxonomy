@@ -141,14 +141,15 @@ Edit `pipeline_config.json` to customize:
 ## Citation
 
 ```bibtex
-@inproceedings{{attention_faults_2026,
-  title={{Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks}},
-  author={{Anonymous}},
-  booktitle={{Proceedings of the 48th International Conference on Software Engineering}},
-  pages={{TBD}},
-  year={{2026}},
-  organization={{ACM}}
-}}
+@inproceedings{jahan2026attention,
+  title     = {Why Attention Fails: A Taxonomy of Faults in Attention-Based Neural Networks},
+  author    = {Jahan, Sigma and Rajput, Saurabhsingh and Sharma, Tushar and Rahman, Masud},
+  booktitle = {Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering (ICSE)},
+  address   = {Rio de Janeiro, Brazil},
+  pages     = {3053--3065},
+  year      = {2026},
+  doi       = {10.1145/3744916.3773118}
+}
 ```
 
 
