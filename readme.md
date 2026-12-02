@@ -11,7 +11,29 @@ This repository contains the complete artifact and replication package for the I
 
 Modern AI systems, including LLMs like ChatGPT and Gemini, depend on attention mechanisms. However, reliability failures in these architectures are often poorly understood and inadequately addressed by existing taxonomies. Our study provides the first systematic taxonomy of faults in attention-based neural networks (ABNNs), based on empirical analysis of 555 real-world faults from 96 projects and 10 frameworks.
 
+<p align="center">
+  <img src="figures/study-workflow.png" alt="Study workflow from data collection through manual analysis, taxonomy development and validation">
+  <br>
+  <em>Study workflow. We collected 555 faults, coded them in two rounds, built the taxonomy and validated it on CNN and RNN faults.</em>
+</p>
+
 **This repository is intended for both researchers and practitioners. It offers curated datasets, code for analysis and taxonomy development, as well as scripts and validation artifacts for replication and artifact evaluation.**
+
+---
+
+## The Taxonomy
+
+<p align="center">
+  <img src="figures/fault-taxonomy.png" alt="Taxonomy of faults in attention-based neural networks, with seven attention-specific categories">
+  <br>
+  <em>Taxonomy of faults in ABNNs. Colored boxes mark new fault categories and light gray marks existing ones. Click to view at full size.</em>
+</p>
+
+<p align="center">
+  <img src="figures/fault-distribution.png" alt="Pie chart of all ABNN faults and bar chart of the seven attention-specific categories" width="80%">
+  <br>
+  <em>Distribution of (a) all faults in ABNNs and (b) attention-specific faults.</em>
+</p>
 
 ---
 
